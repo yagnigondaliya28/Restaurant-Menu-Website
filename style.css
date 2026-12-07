@@ -337,3 +337,219 @@ footer p {
         padding: 80px 7%;
     }
 }
+
+/* ===== ROYAL TASTE OFFERS PAGE ===== */
+
+.offers-page {
+    background: #101010;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.offers-page a {
+    text-decoration: none;
+}
+
+/* Header */
+
+.offers-header {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #333;
+}
+
+.offers-header h1,
+.offers-footer h2 {
+    font-size: 28px;
+    color: white;
+}
+
+.offers-header h1 span,
+.offers-footer h2 span {
+    color: #d4af37;
+}
+
+.offers-header a {
+    color: #d4af37;
+    font-weight: bold;
+}
+
+/* Hero */
+
+.offers-hero {
+    text-align: center;
+    padding: 100px 20px 80px;
+    background: linear-gradient(135deg, #181818, #292015);
+}
+
+.gold-text {
+    color: #d4af37;
+    letter-spacing: 5px;
+    font-weight: bold;
+}
+
+.offers-hero h2 {
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+.offers-hero > p:last-child {
+    color: #ccc;
+    font-size: 17px;
+}
+
+/* Offers Section */
+
+.offers-section {
+    padding: 75px 8%;
+}
+
+.offers-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.offers-heading p {
+    color: #d4af37;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.offers-heading h2 {
+    font-size: 36px;
+}
+
+/* Offer Cards */
+
+.offers-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.offer-card {
+    background: #1c1c1c;
+    border: 1px solid #393020;
+    border-radius: 15px;
+    padding: 35px 25px;
+    text-align: center;
+    transition: 0.4s;
+}
+
+.offer-card:hover {
+    transform: translateY(-12px);
+    border-color: #d4af37;
+    box-shadow: 0 10px 30px rgba(212,175,55,0.18);
+}
+
+.offer-icon {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.offer-tag {
+    color: #d4af37;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.offer-card h3 {
+    font-size: 25px;
+    margin: 18px 0;
+}
+
+.discount {
+    font-size: 48px;
+    font-weight: bold;
+    color: #d4af37;
+    margin: 20px 0;
+}
+
+.discount small {
+    font-size: 17px;
+}
+
+.offer-card p {
+    color: #bbb;
+    line-height: 1.8;
+    min-height: 80px;
+}
+
+.offer-card a {
+    display: inline-block;
+    margin-top: 20px;
+    background: #d4af37;
+    color: #111;
+    padding: 13px 28px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.offer-card a:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+/* Featured Card */
+
+.offer-card.featured {
+    border: 2px solid #d4af37;
+    background: linear-gradient(145deg, #292316, #1c1c1c);
+}
+
+/* Footer */
+
+.offers-footer {
+    text-align: center;
+    padding: 35px 15px;
+    background: #080808;
+    border-top: 1px solid #333;
+}
+
+.offers-footer p {
+    color: #999;
+    font-size: 14px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 900px) {
+    .offers-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .offers-header {
+        padding: 18px 5%;
+    }
+
+    .offers-header h1 {
+        font-size: 22px;
+    }
+
+    .offers-hero {
+        padding: 70px 15px;
+    }
+
+    .offers-hero h2 {
+        font-size: 38px;
+    }
+
+    .offers-section {
+        padding: 50px 5%;
+    }
+
+    .offers-container {
+        grid-template-columns: 1fr;
+    }
+
+    .offers-heading h2 {
+        font-size: 28px;
+    }
+}
